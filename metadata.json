@@ -1,0 +1,6 @@
+{
+  "name": "InstaPlanner",
+  "description": "Instagram Business & Creator account audit, strategy, content calendar, and workflow planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
